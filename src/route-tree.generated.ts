@@ -11,60 +11,60 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as MainRouteRouteImport } from './routes/_main/route'
 import { Route as MainIndexRouteImport } from './routes/_main/index'
-import { Route as AuthSignupRouteImport } from './routes/auth/signup'
-import { Route as AuthSignoutRouteImport } from './routes/auth/signout'
-import { Route as AuthSigninRouteImport } from './routes/auth/signin'
-import { Route as MainTeamRouteImport } from './routes/_main/team'
-import { Route as MainSecretsRouteImport } from './routes/_main/secrets'
-import { Route as MainDomainsRouteImport } from './routes/_main/domains'
-import { Route as MainDeployRouteImport } from './routes/_main/deploy'
 import { Route as MainActivityRouteImport } from './routes/_main/activity'
-import { Route as MainVolumesRouteRouteImport } from './routes/_main/volumes/route'
-import { Route as MainSettingsRouteRouteImport } from './routes/_main/settings/route'
-import { Route as MainSandboxesRouteRouteImport } from './routes/_main/sandboxes/route'
+import { Route as MainDeployRouteImport } from './routes/_main/deploy'
+import { Route as MainDomainsRouteImport } from './routes/_main/domains'
 import { Route as MainOneClicksRouteRouteImport } from './routes/_main/one-clicks/route'
-import { Route as MainVolumesIndexRouteImport } from './routes/_main/volumes/index'
-import { Route as MainSettingsIndexRouteImport } from './routes/_main/settings/index'
-import { Route as MainServicesIndexRouteImport } from './routes/_main/services/index'
-import { Route as MainSandboxesIndexRouteImport } from './routes/_main/sandboxes/index'
-import { Route as MainOneClicksIndexRouteImport } from './routes/_main/one-clicks/index'
-import { Route as AccountWorkosCallbackRouteImport } from './routes/account/workos.callback'
-import { Route as AccountOrganization_invitationsInvitationIdRouteImport } from './routes/account/organization_invitations.$invitationId'
-import { Route as MainVolumesSnapshotsRouteImport } from './routes/_main/volumes/snapshots'
-import { Route as MainVolumesNewRouteImport } from './routes/_main/volumes/new'
-import { Route as MainSettingsRegistryConfigurationRouteImport } from './routes/_main/settings/registry-configuration'
-import { Route as MainSettingsPlansRouteImport } from './routes/_main/settings/plans'
-import { Route as MainSettingsBillingRouteImport } from './routes/_main/settings/billing'
-import { Route as MainSettingsApiRouteImport } from './routes/_main/settings/api'
-import { Route as MainServicesNewRouteImport } from './routes/_main/services/new'
-import { Route as MainServicesDeployRouteImport } from './routes/_main/services/deploy'
-import { Route as MainDatabaseServicesNewRouteImport } from './routes/_main/database-services/new'
-import { Route as MainUserSettingsRouteRouteImport } from './routes/_main/user.settings/route'
-import { Route as MainServicesServiceIdRouteRouteImport } from './routes/_main/services/$serviceId/route'
-import { Route as MainSandboxesServiceIdRouteRouteImport } from './routes/_main/sandboxes/$serviceId/route'
-import { Route as MainOneClicksSlugRouteRouteImport } from './routes/_main/one-clicks/$slug.route'
+import { Route as MainSandboxesRouteRouteImport } from './routes/_main/sandboxes/route'
+import { Route as MainSecretsRouteImport } from './routes/_main/secrets'
+import { Route as MainSettingsRouteRouteImport } from './routes/_main/settings/route'
+import { Route as MainTeamRouteImport } from './routes/_main/team'
+import { Route as MainVolumesRouteRouteImport } from './routes/_main/volumes/route'
+import { Route as AuthSigninRouteImport } from './routes/auth/signin'
+import { Route as AuthSignoutRouteImport } from './routes/auth/signout'
+import { Route as AuthSignupRouteImport } from './routes/auth/signup'
 import { Route as MainDatabaseServicesDatabaseServiceIdRouteRouteImport } from './routes/_main/database-services/$databaseServiceId/route'
-import { Route as MainUserSettingsIndexRouteImport } from './routes/_main/user.settings/index'
-import { Route as MainServicesServiceIdIndexRouteImport } from './routes/_main/services/$serviceId/index'
-import { Route as MainSandboxesServiceIdIndexRouteImport } from './routes/_main/sandboxes/$serviceId/index'
-import { Route as MainProjectSettingsIndexRouteImport } from './routes/_main/project.settings/index'
-import { Route as MainOneClicksSlugIndexRouteImport } from './routes/_main/one-clicks/$slug.index'
-import { Route as MainDatabaseServicesDatabaseServiceIdIndexRouteImport } from './routes/_main/database-services/$databaseServiceId/index'
-import { Route as OrganizationDeactivateConfirmConfirmationIdRouteImport } from './routes/organization/deactivate.confirm.$confirmationId'
-import { Route as AccountOauthGithubCallbackRouteImport } from './routes/account/oauth.github.callback'
-import { Route as MainUserSettingsOrganizationsRouteImport } from './routes/_main/user.settings/organizations'
-import { Route as MainUserSettingsApiRouteImport } from './routes/_main/user.settings/api'
-import { Route as MainServicesServiceIdSettingsRouteImport } from './routes/_main/services/$serviceId/settings'
-import { Route as MainServicesServiceIdMetricsRouteImport } from './routes/_main/services/$serviceId/metrics'
-import { Route as MainServicesServiceIdConsoleRouteImport } from './routes/_main/services/$serviceId/console'
-import { Route as MainSandboxesServiceIdMetricsRouteImport } from './routes/_main/sandboxes/$serviceId/metrics'
-import { Route as MainSandboxesServiceIdConsoleRouteImport } from './routes/_main/sandboxes/$serviceId/console'
-import { Route as MainOneClicksSlugDeployRouteImport } from './routes/_main/one-clicks/$slug.deploy'
-import { Route as MainDatabaseServicesDatabaseServiceIdSettingsRouteImport } from './routes/_main/database-services/$databaseServiceId/settings'
-import { Route as MainDatabaseServicesDatabaseServiceIdRolesRouteImport } from './routes/_main/database-services/$databaseServiceId/roles'
-import { Route as MainDatabaseServicesDatabaseServiceIdDatabasesRouteImport } from './routes/_main/database-services/$databaseServiceId/databases'
-import { Route as MainAuthSsoDiscourseRouteImport } from './routes/_main/auth/sso.discourse'
+import { Route as MainDatabaseServicesNewRouteImport } from './routes/_main/database-services/new'
+import { Route as MainOneClicksIndexRouteImport } from './routes/_main/one-clicks/index'
+import { Route as MainOneClicksSlugRouteRouteImport } from './routes/_main/one-clicks/$slug.route'
+import { Route as MainSandboxesIndexRouteImport } from './routes/_main/sandboxes/index'
+import { Route as MainSandboxesServiceIdRouteRouteImport } from './routes/_main/sandboxes/$serviceId/route'
+import { Route as MainServicesIndexRouteImport } from './routes/_main/services/index'
+import { Route as MainServicesServiceIdRouteRouteImport } from './routes/_main/services/$serviceId/route'
+import { Route as MainServicesDeployRouteImport } from './routes/_main/services/deploy'
+import { Route as MainServicesNewRouteImport } from './routes/_main/services/new'
+import { Route as MainSettingsIndexRouteImport } from './routes/_main/settings/index'
+import { Route as MainSettingsApiRouteImport } from './routes/_main/settings/api'
+import { Route as MainSettingsBillingRouteImport } from './routes/_main/settings/billing'
+import { Route as MainSettingsPlansRouteImport } from './routes/_main/settings/plans'
+import { Route as MainSettingsRegistryConfigurationRouteImport } from './routes/_main/settings/registry-configuration'
+import { Route as MainUserSettingsRouteRouteImport } from './routes/_main/user.settings/route'
+import { Route as MainVolumesIndexRouteImport } from './routes/_main/volumes/index'
+import { Route as MainVolumesNewRouteImport } from './routes/_main/volumes/new'
+import { Route as MainVolumesSnapshotsRouteImport } from './routes/_main/volumes/snapshots'
+import { Route as AccountOrganization_invitationsInvitationIdRouteImport } from './routes/account/organization_invitations.$invitationId'
+import { Route as AccountWorkosCallbackRouteImport } from './routes/account/workos.callback'
 import { Route as MainAuthSsoCannyRouteImport } from './routes/_main/auth/sso.canny'
+import { Route as MainAuthSsoDiscourseRouteImport } from './routes/_main/auth/sso.discourse'
+import { Route as MainDatabaseServicesDatabaseServiceIdIndexRouteImport } from './routes/_main/database-services/$databaseServiceId/index'
+import { Route as MainDatabaseServicesDatabaseServiceIdDatabasesRouteImport } from './routes/_main/database-services/$databaseServiceId/databases'
+import { Route as MainDatabaseServicesDatabaseServiceIdRolesRouteImport } from './routes/_main/database-services/$databaseServiceId/roles'
+import { Route as MainDatabaseServicesDatabaseServiceIdSettingsRouteImport } from './routes/_main/database-services/$databaseServiceId/settings'
+import { Route as MainOneClicksSlugIndexRouteImport } from './routes/_main/one-clicks/$slug.index'
+import { Route as MainOneClicksSlugDeployRouteImport } from './routes/_main/one-clicks/$slug.deploy'
+import { Route as MainProjectSettingsIndexRouteImport } from './routes/_main/project.settings/index'
+import { Route as MainSandboxesServiceIdIndexRouteImport } from './routes/_main/sandboxes/$serviceId/index'
+import { Route as MainSandboxesServiceIdConsoleRouteImport } from './routes/_main/sandboxes/$serviceId/console'
+import { Route as MainSandboxesServiceIdMetricsRouteImport } from './routes/_main/sandboxes/$serviceId/metrics'
+import { Route as MainServicesServiceIdIndexRouteImport } from './routes/_main/services/$serviceId/index'
+import { Route as MainServicesServiceIdConsoleRouteImport } from './routes/_main/services/$serviceId/console'
+import { Route as MainServicesServiceIdMetricsRouteImport } from './routes/_main/services/$serviceId/metrics'
+import { Route as MainServicesServiceIdSettingsRouteImport } from './routes/_main/services/$serviceId/settings'
+import { Route as MainUserSettingsIndexRouteImport } from './routes/_main/user.settings/index'
+import { Route as MainUserSettingsApiRouteImport } from './routes/_main/user.settings/api'
+import { Route as MainUserSettingsOrganizationsRouteImport } from './routes/_main/user.settings/organizations'
+import { Route as AccountOauthGithubCallbackRouteImport } from './routes/account/oauth.github.callback'
+import { Route as OrganizationDeactivateConfirmConfirmationIdRouteImport } from './routes/organization/deactivate.confirm.$confirmationId'
 
 const MainRouteRoute = MainRouteRouteImport.update({
   id: '/_main',
@@ -75,34 +75,9 @@ const MainIndexRoute = MainIndexRouteImport.update({
   path: '/',
   getParentRoute: () => MainRouteRoute,
 } as any)
-const AuthSignupRoute = AuthSignupRouteImport.update({
-  id: '/auth/signup',
-  path: '/auth/signup',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthSignoutRoute = AuthSignoutRouteImport.update({
-  id: '/auth/signout',
-  path: '/auth/signout',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthSigninRoute = AuthSigninRouteImport.update({
-  id: '/auth/signin',
-  path: '/auth/signin',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MainTeamRoute = MainTeamRouteImport.update({
-  id: '/team',
-  path: '/team',
-  getParentRoute: () => MainRouteRoute,
-} as any)
-const MainSecretsRoute = MainSecretsRouteImport.update({
-  id: '/secrets',
-  path: '/secrets',
-  getParentRoute: () => MainRouteRoute,
-} as any)
-const MainDomainsRoute = MainDomainsRouteImport.update({
-  id: '/domains',
-  path: '/domains',
+const MainActivityRoute = MainActivityRouteImport.update({
+  id: '/activity',
+  path: '/activity',
   getParentRoute: () => MainRouteRoute,
 } as any)
 const MainDeployRoute = MainDeployRouteImport.update({
@@ -110,24 +85,9 @@ const MainDeployRoute = MainDeployRouteImport.update({
   path: '/deploy',
   getParentRoute: () => MainRouteRoute,
 } as any)
-const MainActivityRoute = MainActivityRouteImport.update({
-  id: '/activity',
-  path: '/activity',
-  getParentRoute: () => MainRouteRoute,
-} as any)
-const MainVolumesRouteRoute = MainVolumesRouteRouteImport.update({
-  id: '/volumes',
-  path: '/volumes',
-  getParentRoute: () => MainRouteRoute,
-} as any)
-const MainSettingsRouteRoute = MainSettingsRouteRouteImport.update({
-  id: '/settings',
-  path: '/settings',
-  getParentRoute: () => MainRouteRoute,
-} as any)
-const MainSandboxesRouteRoute = MainSandboxesRouteRouteImport.update({
-  id: '/sandboxes',
-  path: '/sandboxes',
+const MainDomainsRoute = MainDomainsRouteImport.update({
+  id: '/domains',
+  path: '/domains',
   getParentRoute: () => MainRouteRoute,
 } as any)
 const MainOneClicksRouteRoute = MainOneClicksRouteRouteImport.update({
@@ -135,91 +95,81 @@ const MainOneClicksRouteRoute = MainOneClicksRouteRouteImport.update({
   path: '/one-clicks',
   getParentRoute: () => MainRouteRoute,
 } as any)
-const MainVolumesIndexRoute = MainVolumesIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => MainVolumesRouteRoute,
-} as any)
-const MainSettingsIndexRoute = MainSettingsIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => MainSettingsRouteRoute,
-} as any)
-const MainServicesIndexRoute = MainServicesIndexRouteImport.update({
-  id: '/services/',
-  path: '/services/',
+const MainSandboxesRouteRoute = MainSandboxesRouteRouteImport.update({
+  id: '/sandboxes',
+  path: '/sandboxes',
   getParentRoute: () => MainRouteRoute,
 } as any)
-const MainSandboxesIndexRoute = MainSandboxesIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => MainSandboxesRouteRoute,
+const MainSecretsRoute = MainSecretsRouteImport.update({
+  id: '/secrets',
+  path: '/secrets',
+  getParentRoute: () => MainRouteRoute,
+} as any)
+const MainSettingsRouteRoute = MainSettingsRouteRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => MainRouteRoute,
+} as any)
+const MainTeamRoute = MainTeamRouteImport.update({
+  id: '/team',
+  path: '/team',
+  getParentRoute: () => MainRouteRoute,
+} as any)
+const MainVolumesRouteRoute = MainVolumesRouteRouteImport.update({
+  id: '/volumes',
+  path: '/volumes',
+  getParentRoute: () => MainRouteRoute,
+} as any)
+const AuthSigninRoute = AuthSigninRouteImport.update({
+  id: '/auth/signin',
+  path: '/auth/signin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthSignoutRoute = AuthSignoutRouteImport.update({
+  id: '/auth/signout',
+  path: '/auth/signout',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthSignupRoute = AuthSignupRouteImport.update({
+  id: '/auth/signup',
+  path: '/auth/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MainDatabaseServicesDatabaseServiceIdRouteRoute =
+  MainDatabaseServicesDatabaseServiceIdRouteRouteImport.update({
+    id: '/database-services/$databaseServiceId',
+    path: '/database-services/$databaseServiceId',
+    getParentRoute: () => MainRouteRoute,
+  } as any)
+const MainDatabaseServicesNewRoute = MainDatabaseServicesNewRouteImport.update({
+  id: '/database-services/new',
+  path: '/database-services/new',
+  getParentRoute: () => MainRouteRoute,
 } as any)
 const MainOneClicksIndexRoute = MainOneClicksIndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => MainOneClicksRouteRoute,
 } as any)
-const AccountWorkosCallbackRoute = AccountWorkosCallbackRouteImport.update({
-  id: '/account/workos/callback',
-  path: '/account/workos/callback',
-  getParentRoute: () => rootRouteImport,
+const MainOneClicksSlugRouteRoute = MainOneClicksSlugRouteRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => MainOneClicksRouteRoute,
 } as any)
-const AccountOrganization_invitationsInvitationIdRoute =
-  AccountOrganization_invitationsInvitationIdRouteImport.update({
-    id: '/account/organization_invitations/$invitationId',
-    path: '/account/organization_invitations/$invitationId',
-    getParentRoute: () => rootRouteImport,
+const MainSandboxesIndexRoute = MainSandboxesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => MainSandboxesRouteRoute,
+} as any)
+const MainSandboxesServiceIdRouteRoute =
+  MainSandboxesServiceIdRouteRouteImport.update({
+    id: '/$serviceId',
+    path: '/$serviceId',
+    getParentRoute: () => MainSandboxesRouteRoute,
   } as any)
-const MainVolumesSnapshotsRoute = MainVolumesSnapshotsRouteImport.update({
-  id: '/snapshots',
-  path: '/snapshots',
-  getParentRoute: () => MainVolumesRouteRoute,
-} as any)
-const MainVolumesNewRoute = MainVolumesNewRouteImport.update({
-  id: '/new',
-  path: '/new',
-  getParentRoute: () => MainVolumesRouteRoute,
-} as any)
-const MainSettingsRegistryConfigurationRoute =
-  MainSettingsRegistryConfigurationRouteImport.update({
-    id: '/registry-configuration',
-    path: '/registry-configuration',
-    getParentRoute: () => MainSettingsRouteRoute,
-  } as any)
-const MainSettingsPlansRoute = MainSettingsPlansRouteImport.update({
-  id: '/plans',
-  path: '/plans',
-  getParentRoute: () => MainSettingsRouteRoute,
-} as any)
-const MainSettingsBillingRoute = MainSettingsBillingRouteImport.update({
-  id: '/billing',
-  path: '/billing',
-  getParentRoute: () => MainSettingsRouteRoute,
-} as any)
-const MainSettingsApiRoute = MainSettingsApiRouteImport.update({
-  id: '/api',
-  path: '/api',
-  getParentRoute: () => MainSettingsRouteRoute,
-} as any)
-const MainServicesNewRoute = MainServicesNewRouteImport.update({
-  id: '/services/new',
-  path: '/services/new',
-  getParentRoute: () => MainRouteRoute,
-} as any)
-const MainServicesDeployRoute = MainServicesDeployRouteImport.update({
-  id: '/services/deploy',
-  path: '/services/deploy',
-  getParentRoute: () => MainRouteRoute,
-} as any)
-const MainDatabaseServicesNewRoute = MainDatabaseServicesNewRouteImport.update({
-  id: '/database-services/new',
-  path: '/database-services/new',
-  getParentRoute: () => MainRouteRoute,
-} as any)
-const MainUserSettingsRouteRoute = MainUserSettingsRouteRouteImport.update({
-  id: '/user/settings',
-  path: '/user/settings',
+const MainServicesIndexRoute = MainServicesIndexRouteImport.update({
+  id: '/services/',
+  path: '/services/',
   getParentRoute: () => MainRouteRoute,
 } as any)
 const MainServicesServiceIdRouteRoute =
@@ -228,125 +178,87 @@ const MainServicesServiceIdRouteRoute =
     path: '/services/$serviceId',
     getParentRoute: () => MainRouteRoute,
   } as any)
-const MainSandboxesServiceIdRouteRoute =
-  MainSandboxesServiceIdRouteRouteImport.update({
-    id: '/$serviceId',
-    path: '/$serviceId',
-    getParentRoute: () => MainSandboxesRouteRoute,
-  } as any)
-const MainOneClicksSlugRouteRoute = MainOneClicksSlugRouteRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => MainOneClicksRouteRoute,
+const MainServicesDeployRoute = MainServicesDeployRouteImport.update({
+  id: '/services/deploy',
+  path: '/services/deploy',
+  getParentRoute: () => MainRouteRoute,
 } as any)
-const MainDatabaseServicesDatabaseServiceIdRouteRoute =
-  MainDatabaseServicesDatabaseServiceIdRouteRouteImport.update({
-    id: '/database-services/$databaseServiceId',
-    path: '/database-services/$databaseServiceId',
-    getParentRoute: () => MainRouteRoute,
-  } as any)
-const MainUserSettingsIndexRoute = MainUserSettingsIndexRouteImport.update({
+const MainServicesNewRoute = MainServicesNewRouteImport.update({
+  id: '/services/new',
+  path: '/services/new',
+  getParentRoute: () => MainRouteRoute,
+} as any)
+const MainSettingsIndexRoute = MainSettingsIndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => MainUserSettingsRouteRoute,
+  getParentRoute: () => MainSettingsRouteRoute,
 } as any)
-const MainServicesServiceIdIndexRoute =
-  MainServicesServiceIdIndexRouteImport.update({
-    id: '/',
-    path: '/',
-    getParentRoute: () => MainServicesServiceIdRouteRoute,
+const MainSettingsApiRoute = MainSettingsApiRouteImport.update({
+  id: '/api',
+  path: '/api',
+  getParentRoute: () => MainSettingsRouteRoute,
+} as any)
+const MainSettingsBillingRoute = MainSettingsBillingRouteImport.update({
+  id: '/billing',
+  path: '/billing',
+  getParentRoute: () => MainSettingsRouteRoute,
+} as any)
+const MainSettingsPlansRoute = MainSettingsPlansRouteImport.update({
+  id: '/plans',
+  path: '/plans',
+  getParentRoute: () => MainSettingsRouteRoute,
+} as any)
+const MainSettingsRegistryConfigurationRoute =
+  MainSettingsRegistryConfigurationRouteImport.update({
+    id: '/registry-configuration',
+    path: '/registry-configuration',
+    getParentRoute: () => MainSettingsRouteRoute,
   } as any)
-const MainSandboxesServiceIdIndexRoute =
-  MainSandboxesServiceIdIndexRouteImport.update({
-    id: '/',
-    path: '/',
-    getParentRoute: () => MainSandboxesServiceIdRouteRoute,
-  } as any)
-const MainProjectSettingsIndexRoute =
-  MainProjectSettingsIndexRouteImport.update({
-    id: '/project/settings/',
-    path: '/project/settings/',
-    getParentRoute: () => MainRouteRoute,
-  } as any)
-const MainOneClicksSlugIndexRoute = MainOneClicksSlugIndexRouteImport.update({
+const MainUserSettingsRouteRoute = MainUserSettingsRouteRouteImport.update({
+  id: '/user/settings',
+  path: '/user/settings',
+  getParentRoute: () => MainRouteRoute,
+} as any)
+const MainVolumesIndexRoute = MainVolumesIndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => MainOneClicksSlugRouteRoute,
+  getParentRoute: () => MainVolumesRouteRoute,
+} as any)
+const MainVolumesNewRoute = MainVolumesNewRouteImport.update({
+  id: '/new',
+  path: '/new',
+  getParentRoute: () => MainVolumesRouteRoute,
+} as any)
+const MainVolumesSnapshotsRoute = MainVolumesSnapshotsRouteImport.update({
+  id: '/snapshots',
+  path: '/snapshots',
+  getParentRoute: () => MainVolumesRouteRoute,
+} as any)
+const AccountOrganization_invitationsInvitationIdRoute =
+  AccountOrganization_invitationsInvitationIdRouteImport.update({
+    id: '/account/organization_invitations/$invitationId',
+    path: '/account/organization_invitations/$invitationId',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AccountWorkosCallbackRoute = AccountWorkosCallbackRouteImport.update({
+  id: '/account/workos/callback',
+  path: '/account/workos/callback',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MainAuthSsoCannyRoute = MainAuthSsoCannyRouteImport.update({
+  id: '/auth/sso/canny',
+  path: '/auth/sso/canny',
+  getParentRoute: () => MainRouteRoute,
+} as any)
+const MainAuthSsoDiscourseRoute = MainAuthSsoDiscourseRouteImport.update({
+  id: '/auth/sso/discourse',
+  path: '/auth/sso/discourse',
+  getParentRoute: () => MainRouteRoute,
 } as any)
 const MainDatabaseServicesDatabaseServiceIdIndexRoute =
   MainDatabaseServicesDatabaseServiceIdIndexRouteImport.update({
     id: '/',
     path: '/',
-    getParentRoute: () => MainDatabaseServicesDatabaseServiceIdRouteRoute,
-  } as any)
-const OrganizationDeactivateConfirmConfirmationIdRoute =
-  OrganizationDeactivateConfirmConfirmationIdRouteImport.update({
-    id: '/organization/deactivate/confirm/$confirmationId',
-    path: '/organization/deactivate/confirm/$confirmationId',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const AccountOauthGithubCallbackRoute =
-  AccountOauthGithubCallbackRouteImport.update({
-    id: '/account/oauth/github/callback',
-    path: '/account/oauth/github/callback',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MainUserSettingsOrganizationsRoute =
-  MainUserSettingsOrganizationsRouteImport.update({
-    id: '/organizations',
-    path: '/organizations',
-    getParentRoute: () => MainUserSettingsRouteRoute,
-  } as any)
-const MainUserSettingsApiRoute = MainUserSettingsApiRouteImport.update({
-  id: '/api',
-  path: '/api',
-  getParentRoute: () => MainUserSettingsRouteRoute,
-} as any)
-const MainServicesServiceIdSettingsRoute =
-  MainServicesServiceIdSettingsRouteImport.update({
-    id: '/settings',
-    path: '/settings',
-    getParentRoute: () => MainServicesServiceIdRouteRoute,
-  } as any)
-const MainServicesServiceIdMetricsRoute =
-  MainServicesServiceIdMetricsRouteImport.update({
-    id: '/metrics',
-    path: '/metrics',
-    getParentRoute: () => MainServicesServiceIdRouteRoute,
-  } as any)
-const MainServicesServiceIdConsoleRoute =
-  MainServicesServiceIdConsoleRouteImport.update({
-    id: '/console',
-    path: '/console',
-    getParentRoute: () => MainServicesServiceIdRouteRoute,
-  } as any)
-const MainSandboxesServiceIdMetricsRoute =
-  MainSandboxesServiceIdMetricsRouteImport.update({
-    id: '/metrics',
-    path: '/metrics',
-    getParentRoute: () => MainSandboxesServiceIdRouteRoute,
-  } as any)
-const MainSandboxesServiceIdConsoleRoute =
-  MainSandboxesServiceIdConsoleRouteImport.update({
-    id: '/console',
-    path: '/console',
-    getParentRoute: () => MainSandboxesServiceIdRouteRoute,
-  } as any)
-const MainOneClicksSlugDeployRoute = MainOneClicksSlugDeployRouteImport.update({
-  id: '/deploy',
-  path: '/deploy',
-  getParentRoute: () => MainOneClicksSlugRouteRoute,
-} as any)
-const MainDatabaseServicesDatabaseServiceIdSettingsRoute =
-  MainDatabaseServicesDatabaseServiceIdSettingsRouteImport.update({
-    id: '/settings',
-    path: '/settings',
-    getParentRoute: () => MainDatabaseServicesDatabaseServiceIdRouteRoute,
-  } as any)
-const MainDatabaseServicesDatabaseServiceIdRolesRoute =
-  MainDatabaseServicesDatabaseServiceIdRolesRouteImport.update({
-    id: '/roles',
-    path: '/roles',
     getParentRoute: () => MainDatabaseServicesDatabaseServiceIdRouteRoute,
   } as any)
 const MainDatabaseServicesDatabaseServiceIdDatabasesRoute =
@@ -355,16 +267,104 @@ const MainDatabaseServicesDatabaseServiceIdDatabasesRoute =
     path: '/databases',
     getParentRoute: () => MainDatabaseServicesDatabaseServiceIdRouteRoute,
   } as any)
-const MainAuthSsoDiscourseRoute = MainAuthSsoDiscourseRouteImport.update({
-  id: '/auth/sso/discourse',
-  path: '/auth/sso/discourse',
-  getParentRoute: () => MainRouteRoute,
+const MainDatabaseServicesDatabaseServiceIdRolesRoute =
+  MainDatabaseServicesDatabaseServiceIdRolesRouteImport.update({
+    id: '/roles',
+    path: '/roles',
+    getParentRoute: () => MainDatabaseServicesDatabaseServiceIdRouteRoute,
+  } as any)
+const MainDatabaseServicesDatabaseServiceIdSettingsRoute =
+  MainDatabaseServicesDatabaseServiceIdSettingsRouteImport.update({
+    id: '/settings',
+    path: '/settings',
+    getParentRoute: () => MainDatabaseServicesDatabaseServiceIdRouteRoute,
+  } as any)
+const MainOneClicksSlugIndexRoute = MainOneClicksSlugIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => MainOneClicksSlugRouteRoute,
 } as any)
-const MainAuthSsoCannyRoute = MainAuthSsoCannyRouteImport.update({
-  id: '/auth/sso/canny',
-  path: '/auth/sso/canny',
-  getParentRoute: () => MainRouteRoute,
+const MainOneClicksSlugDeployRoute = MainOneClicksSlugDeployRouteImport.update({
+  id: '/deploy',
+  path: '/deploy',
+  getParentRoute: () => MainOneClicksSlugRouteRoute,
 } as any)
+const MainProjectSettingsIndexRoute =
+  MainProjectSettingsIndexRouteImport.update({
+    id: '/project/settings/',
+    path: '/project/settings/',
+    getParentRoute: () => MainRouteRoute,
+  } as any)
+const MainSandboxesServiceIdIndexRoute =
+  MainSandboxesServiceIdIndexRouteImport.update({
+    id: '/',
+    path: '/',
+    getParentRoute: () => MainSandboxesServiceIdRouteRoute,
+  } as any)
+const MainSandboxesServiceIdConsoleRoute =
+  MainSandboxesServiceIdConsoleRouteImport.update({
+    id: '/console',
+    path: '/console',
+    getParentRoute: () => MainSandboxesServiceIdRouteRoute,
+  } as any)
+const MainSandboxesServiceIdMetricsRoute =
+  MainSandboxesServiceIdMetricsRouteImport.update({
+    id: '/metrics',
+    path: '/metrics',
+    getParentRoute: () => MainSandboxesServiceIdRouteRoute,
+  } as any)
+const MainServicesServiceIdIndexRoute =
+  MainServicesServiceIdIndexRouteImport.update({
+    id: '/',
+    path: '/',
+    getParentRoute: () => MainServicesServiceIdRouteRoute,
+  } as any)
+const MainServicesServiceIdConsoleRoute =
+  MainServicesServiceIdConsoleRouteImport.update({
+    id: '/console',
+    path: '/console',
+    getParentRoute: () => MainServicesServiceIdRouteRoute,
+  } as any)
+const MainServicesServiceIdMetricsRoute =
+  MainServicesServiceIdMetricsRouteImport.update({
+    id: '/metrics',
+    path: '/metrics',
+    getParentRoute: () => MainServicesServiceIdRouteRoute,
+  } as any)
+const MainServicesServiceIdSettingsRoute =
+  MainServicesServiceIdSettingsRouteImport.update({
+    id: '/settings',
+    path: '/settings',
+    getParentRoute: () => MainServicesServiceIdRouteRoute,
+  } as any)
+const MainUserSettingsIndexRoute = MainUserSettingsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => MainUserSettingsRouteRoute,
+} as any)
+const MainUserSettingsApiRoute = MainUserSettingsApiRouteImport.update({
+  id: '/api',
+  path: '/api',
+  getParentRoute: () => MainUserSettingsRouteRoute,
+} as any)
+const MainUserSettingsOrganizationsRoute =
+  MainUserSettingsOrganizationsRouteImport.update({
+    id: '/organizations',
+    path: '/organizations',
+    getParentRoute: () => MainUserSettingsRouteRoute,
+  } as any)
+const AccountOauthGithubCallbackRoute =
+  AccountOauthGithubCallbackRouteImport.update({
+    id: '/account/oauth/github/callback',
+    path: '/account/oauth/github/callback',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const OrganizationDeactivateConfirmConfirmationIdRoute =
+  OrganizationDeactivateConfirmConfirmationIdRouteImport.update({
+    id: '/organization/deactivate/confirm/$confirmationId',
+    path: '/organization/deactivate/confirm/$confirmationId',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof MainIndexRoute
@@ -723,46 +723,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MainIndexRouteImport
       parentRoute: typeof MainRouteRoute
     }
-    '/auth/signup': {
-      id: '/auth/signup'
-      path: '/auth/signup'
-      fullPath: '/auth/signup'
-      preLoaderRoute: typeof AuthSignupRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth/signout': {
-      id: '/auth/signout'
-      path: '/auth/signout'
-      fullPath: '/auth/signout'
-      preLoaderRoute: typeof AuthSignoutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth/signin': {
-      id: '/auth/signin'
-      path: '/auth/signin'
-      fullPath: '/auth/signin'
-      preLoaderRoute: typeof AuthSigninRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/_main/team': {
-      id: '/_main/team'
-      path: '/team'
-      fullPath: '/team'
-      preLoaderRoute: typeof MainTeamRouteImport
-      parentRoute: typeof MainRouteRoute
-    }
-    '/_main/secrets': {
-      id: '/_main/secrets'
-      path: '/secrets'
-      fullPath: '/secrets'
-      preLoaderRoute: typeof MainSecretsRouteImport
-      parentRoute: typeof MainRouteRoute
-    }
-    '/_main/domains': {
-      id: '/_main/domains'
-      path: '/domains'
-      fullPath: '/domains'
-      preLoaderRoute: typeof MainDomainsRouteImport
+    '/_main/activity': {
+      id: '/_main/activity'
+      path: '/activity'
+      fullPath: '/activity'
+      preLoaderRoute: typeof MainActivityRouteImport
       parentRoute: typeof MainRouteRoute
     }
     '/_main/deploy': {
@@ -772,32 +737,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MainDeployRouteImport
       parentRoute: typeof MainRouteRoute
     }
-    '/_main/activity': {
-      id: '/_main/activity'
-      path: '/activity'
-      fullPath: '/activity'
-      preLoaderRoute: typeof MainActivityRouteImport
-      parentRoute: typeof MainRouteRoute
-    }
-    '/_main/volumes': {
-      id: '/_main/volumes'
-      path: '/volumes'
-      fullPath: '/volumes'
-      preLoaderRoute: typeof MainVolumesRouteRouteImport
-      parentRoute: typeof MainRouteRoute
-    }
-    '/_main/settings': {
-      id: '/_main/settings'
-      path: '/settings'
-      fullPath: '/settings'
-      preLoaderRoute: typeof MainSettingsRouteRouteImport
-      parentRoute: typeof MainRouteRoute
-    }
-    '/_main/sandboxes': {
-      id: '/_main/sandboxes'
-      path: '/sandboxes'
-      fullPath: '/sandboxes'
-      preLoaderRoute: typeof MainSandboxesRouteRouteImport
+    '/_main/domains': {
+      id: '/_main/domains'
+      path: '/domains'
+      fullPath: '/domains'
+      preLoaderRoute: typeof MainDomainsRouteImport
       parentRoute: typeof MainRouteRoute
     }
     '/_main/one-clicks': {
@@ -807,109 +751,67 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MainOneClicksRouteRouteImport
       parentRoute: typeof MainRouteRoute
     }
-    '/_main/volumes/': {
-      id: '/_main/volumes/'
-      path: '/'
-      fullPath: '/volumes/'
-      preLoaderRoute: typeof MainVolumesIndexRouteImport
-      parentRoute: typeof MainVolumesRouteRoute
-    }
-    '/_main/settings/': {
-      id: '/_main/settings/'
-      path: '/'
-      fullPath: '/settings/'
-      preLoaderRoute: typeof MainSettingsIndexRouteImport
-      parentRoute: typeof MainSettingsRouteRoute
-    }
-    '/_main/services/': {
-      id: '/_main/services/'
-      path: '/services'
-      fullPath: '/services/'
-      preLoaderRoute: typeof MainServicesIndexRouteImport
+    '/_main/sandboxes': {
+      id: '/_main/sandboxes'
+      path: '/sandboxes'
+      fullPath: '/sandboxes'
+      preLoaderRoute: typeof MainSandboxesRouteRouteImport
       parentRoute: typeof MainRouteRoute
     }
-    '/_main/sandboxes/': {
-      id: '/_main/sandboxes/'
-      path: '/'
-      fullPath: '/sandboxes/'
-      preLoaderRoute: typeof MainSandboxesIndexRouteImport
-      parentRoute: typeof MainSandboxesRouteRoute
-    }
-    '/_main/one-clicks/': {
-      id: '/_main/one-clicks/'
-      path: '/'
-      fullPath: '/one-clicks/'
-      preLoaderRoute: typeof MainOneClicksIndexRouteImport
-      parentRoute: typeof MainOneClicksRouteRoute
-    }
-    '/account/workos/callback': {
-      id: '/account/workos/callback'
-      path: '/account/workos/callback'
-      fullPath: '/account/workos/callback'
-      preLoaderRoute: typeof AccountWorkosCallbackRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/account/organization_invitations/$invitationId': {
-      id: '/account/organization_invitations/$invitationId'
-      path: '/account/organization_invitations/$invitationId'
-      fullPath: '/account/organization_invitations/$invitationId'
-      preLoaderRoute: typeof AccountOrganization_invitationsInvitationIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/_main/volumes/snapshots': {
-      id: '/_main/volumes/snapshots'
-      path: '/snapshots'
-      fullPath: '/volumes/snapshots'
-      preLoaderRoute: typeof MainVolumesSnapshotsRouteImport
-      parentRoute: typeof MainVolumesRouteRoute
-    }
-    '/_main/volumes/new': {
-      id: '/_main/volumes/new'
-      path: '/new'
-      fullPath: '/volumes/new'
-      preLoaderRoute: typeof MainVolumesNewRouteImport
-      parentRoute: typeof MainVolumesRouteRoute
-    }
-    '/_main/settings/registry-configuration': {
-      id: '/_main/settings/registry-configuration'
-      path: '/registry-configuration'
-      fullPath: '/settings/registry-configuration'
-      preLoaderRoute: typeof MainSettingsRegistryConfigurationRouteImport
-      parentRoute: typeof MainSettingsRouteRoute
-    }
-    '/_main/settings/plans': {
-      id: '/_main/settings/plans'
-      path: '/plans'
-      fullPath: '/settings/plans'
-      preLoaderRoute: typeof MainSettingsPlansRouteImport
-      parentRoute: typeof MainSettingsRouteRoute
-    }
-    '/_main/settings/billing': {
-      id: '/_main/settings/billing'
-      path: '/billing'
-      fullPath: '/settings/billing'
-      preLoaderRoute: typeof MainSettingsBillingRouteImport
-      parentRoute: typeof MainSettingsRouteRoute
-    }
-    '/_main/settings/api': {
-      id: '/_main/settings/api'
-      path: '/api'
-      fullPath: '/settings/api'
-      preLoaderRoute: typeof MainSettingsApiRouteImport
-      parentRoute: typeof MainSettingsRouteRoute
-    }
-    '/_main/services/new': {
-      id: '/_main/services/new'
-      path: '/services/new'
-      fullPath: '/services/new'
-      preLoaderRoute: typeof MainServicesNewRouteImport
+    '/_main/secrets': {
+      id: '/_main/secrets'
+      path: '/secrets'
+      fullPath: '/secrets'
+      preLoaderRoute: typeof MainSecretsRouteImport
       parentRoute: typeof MainRouteRoute
     }
-    '/_main/services/deploy': {
-      id: '/_main/services/deploy'
-      path: '/services/deploy'
-      fullPath: '/services/deploy'
-      preLoaderRoute: typeof MainServicesDeployRouteImport
+    '/_main/settings': {
+      id: '/_main/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof MainSettingsRouteRouteImport
+      parentRoute: typeof MainRouteRoute
+    }
+    '/_main/team': {
+      id: '/_main/team'
+      path: '/team'
+      fullPath: '/team'
+      preLoaderRoute: typeof MainTeamRouteImport
+      parentRoute: typeof MainRouteRoute
+    }
+    '/_main/volumes': {
+      id: '/_main/volumes'
+      path: '/volumes'
+      fullPath: '/volumes'
+      preLoaderRoute: typeof MainVolumesRouteRouteImport
+      parentRoute: typeof MainRouteRoute
+    }
+    '/auth/signin': {
+      id: '/auth/signin'
+      path: '/auth/signin'
+      fullPath: '/auth/signin'
+      preLoaderRoute: typeof AuthSigninRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth/signout': {
+      id: '/auth/signout'
+      path: '/auth/signout'
+      fullPath: '/auth/signout'
+      preLoaderRoute: typeof AuthSignoutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth/signup': {
+      id: '/auth/signup'
+      path: '/auth/signup'
+      fullPath: '/auth/signup'
+      preLoaderRoute: typeof AuthSignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_main/database-services/$databaseServiceId': {
+      id: '/_main/database-services/$databaseServiceId'
+      path: '/database-services/$databaseServiceId'
+      fullPath: '/database-services/$databaseServiceId'
+      preLoaderRoute: typeof MainDatabaseServicesDatabaseServiceIdRouteRouteImport
       parentRoute: typeof MainRouteRoute
     }
     '/_main/database-services/new': {
@@ -919,11 +821,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MainDatabaseServicesNewRouteImport
       parentRoute: typeof MainRouteRoute
     }
-    '/_main/user/settings': {
-      id: '/_main/user/settings'
-      path: '/user/settings'
-      fullPath: '/user/settings'
-      preLoaderRoute: typeof MainUserSettingsRouteRouteImport
+    '/_main/one-clicks/': {
+      id: '/_main/one-clicks/'
+      path: '/'
+      fullPath: '/one-clicks/'
+      preLoaderRoute: typeof MainOneClicksIndexRouteImport
+      parentRoute: typeof MainOneClicksRouteRoute
+    }
+    '/_main/one-clicks/$slug': {
+      id: '/_main/one-clicks/$slug'
+      path: '/$slug'
+      fullPath: '/one-clicks/$slug'
+      preLoaderRoute: typeof MainOneClicksSlugRouteRouteImport
+      parentRoute: typeof MainOneClicksRouteRoute
+    }
+    '/_main/sandboxes/': {
+      id: '/_main/sandboxes/'
+      path: '/'
+      fullPath: '/sandboxes/'
+      preLoaderRoute: typeof MainSandboxesIndexRouteImport
+      parentRoute: typeof MainSandboxesRouteRoute
+    }
+    '/_main/sandboxes/$serviceId': {
+      id: '/_main/sandboxes/$serviceId'
+      path: '/$serviceId'
+      fullPath: '/sandboxes/$serviceId'
+      preLoaderRoute: typeof MainSandboxesServiceIdRouteRouteImport
+      parentRoute: typeof MainSandboxesRouteRoute
+    }
+    '/_main/services/': {
+      id: '/_main/services/'
+      path: '/services'
+      fullPath: '/services/'
+      preLoaderRoute: typeof MainServicesIndexRouteImport
       parentRoute: typeof MainRouteRoute
     }
     '/_main/services/$serviceId': {
@@ -933,151 +863,116 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MainServicesServiceIdRouteRouteImport
       parentRoute: typeof MainRouteRoute
     }
-    '/_main/sandboxes/$serviceId': {
-      id: '/_main/sandboxes/$serviceId'
-      path: '/$serviceId'
-      fullPath: '/sandboxes/$serviceId'
-      preLoaderRoute: typeof MainSandboxesServiceIdRouteRouteImport
-      parentRoute: typeof MainSandboxesRouteRoute
-    }
-    '/_main/one-clicks/$slug': {
-      id: '/_main/one-clicks/$slug'
-      path: '/$slug'
-      fullPath: '/one-clicks/$slug'
-      preLoaderRoute: typeof MainOneClicksSlugRouteRouteImport
-      parentRoute: typeof MainOneClicksRouteRoute
-    }
-    '/_main/database-services/$databaseServiceId': {
-      id: '/_main/database-services/$databaseServiceId'
-      path: '/database-services/$databaseServiceId'
-      fullPath: '/database-services/$databaseServiceId'
-      preLoaderRoute: typeof MainDatabaseServicesDatabaseServiceIdRouteRouteImport
+    '/_main/services/deploy': {
+      id: '/_main/services/deploy'
+      path: '/services/deploy'
+      fullPath: '/services/deploy'
+      preLoaderRoute: typeof MainServicesDeployRouteImport
       parentRoute: typeof MainRouteRoute
     }
-    '/_main/user/settings/': {
-      id: '/_main/user/settings/'
-      path: '/'
-      fullPath: '/user/settings/'
-      preLoaderRoute: typeof MainUserSettingsIndexRouteImport
-      parentRoute: typeof MainUserSettingsRouteRoute
-    }
-    '/_main/services/$serviceId/': {
-      id: '/_main/services/$serviceId/'
-      path: '/'
-      fullPath: '/services/$serviceId/'
-      preLoaderRoute: typeof MainServicesServiceIdIndexRouteImport
-      parentRoute: typeof MainServicesServiceIdRouteRoute
-    }
-    '/_main/sandboxes/$serviceId/': {
-      id: '/_main/sandboxes/$serviceId/'
-      path: '/'
-      fullPath: '/sandboxes/$serviceId/'
-      preLoaderRoute: typeof MainSandboxesServiceIdIndexRouteImport
-      parentRoute: typeof MainSandboxesServiceIdRouteRoute
-    }
-    '/_main/project/settings/': {
-      id: '/_main/project/settings/'
-      path: '/project/settings'
-      fullPath: '/project/settings/'
-      preLoaderRoute: typeof MainProjectSettingsIndexRouteImport
+    '/_main/services/new': {
+      id: '/_main/services/new'
+      path: '/services/new'
+      fullPath: '/services/new'
+      preLoaderRoute: typeof MainServicesNewRouteImport
       parentRoute: typeof MainRouteRoute
     }
-    '/_main/one-clicks/$slug/': {
-      id: '/_main/one-clicks/$slug/'
+    '/_main/settings/': {
+      id: '/_main/settings/'
       path: '/'
-      fullPath: '/one-clicks/$slug/'
-      preLoaderRoute: typeof MainOneClicksSlugIndexRouteImport
-      parentRoute: typeof MainOneClicksSlugRouteRoute
+      fullPath: '/settings/'
+      preLoaderRoute: typeof MainSettingsIndexRouteImport
+      parentRoute: typeof MainSettingsRouteRoute
+    }
+    '/_main/settings/api': {
+      id: '/_main/settings/api'
+      path: '/api'
+      fullPath: '/settings/api'
+      preLoaderRoute: typeof MainSettingsApiRouteImport
+      parentRoute: typeof MainSettingsRouteRoute
+    }
+    '/_main/settings/billing': {
+      id: '/_main/settings/billing'
+      path: '/billing'
+      fullPath: '/settings/billing'
+      preLoaderRoute: typeof MainSettingsBillingRouteImport
+      parentRoute: typeof MainSettingsRouteRoute
+    }
+    '/_main/settings/plans': {
+      id: '/_main/settings/plans'
+      path: '/plans'
+      fullPath: '/settings/plans'
+      preLoaderRoute: typeof MainSettingsPlansRouteImport
+      parentRoute: typeof MainSettingsRouteRoute
+    }
+    '/_main/settings/registry-configuration': {
+      id: '/_main/settings/registry-configuration'
+      path: '/registry-configuration'
+      fullPath: '/settings/registry-configuration'
+      preLoaderRoute: typeof MainSettingsRegistryConfigurationRouteImport
+      parentRoute: typeof MainSettingsRouteRoute
+    }
+    '/_main/user/settings': {
+      id: '/_main/user/settings'
+      path: '/user/settings'
+      fullPath: '/user/settings'
+      preLoaderRoute: typeof MainUserSettingsRouteRouteImport
+      parentRoute: typeof MainRouteRoute
+    }
+    '/_main/volumes/': {
+      id: '/_main/volumes/'
+      path: '/'
+      fullPath: '/volumes/'
+      preLoaderRoute: typeof MainVolumesIndexRouteImport
+      parentRoute: typeof MainVolumesRouteRoute
+    }
+    '/_main/volumes/new': {
+      id: '/_main/volumes/new'
+      path: '/new'
+      fullPath: '/volumes/new'
+      preLoaderRoute: typeof MainVolumesNewRouteImport
+      parentRoute: typeof MainVolumesRouteRoute
+    }
+    '/_main/volumes/snapshots': {
+      id: '/_main/volumes/snapshots'
+      path: '/snapshots'
+      fullPath: '/volumes/snapshots'
+      preLoaderRoute: typeof MainVolumesSnapshotsRouteImport
+      parentRoute: typeof MainVolumesRouteRoute
+    }
+    '/account/organization_invitations/$invitationId': {
+      id: '/account/organization_invitations/$invitationId'
+      path: '/account/organization_invitations/$invitationId'
+      fullPath: '/account/organization_invitations/$invitationId'
+      preLoaderRoute: typeof AccountOrganization_invitationsInvitationIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/account/workos/callback': {
+      id: '/account/workos/callback'
+      path: '/account/workos/callback'
+      fullPath: '/account/workos/callback'
+      preLoaderRoute: typeof AccountWorkosCallbackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_main/auth/sso/canny': {
+      id: '/_main/auth/sso/canny'
+      path: '/auth/sso/canny'
+      fullPath: '/auth/sso/canny'
+      preLoaderRoute: typeof MainAuthSsoCannyRouteImport
+      parentRoute: typeof MainRouteRoute
+    }
+    '/_main/auth/sso/discourse': {
+      id: '/_main/auth/sso/discourse'
+      path: '/auth/sso/discourse'
+      fullPath: '/auth/sso/discourse'
+      preLoaderRoute: typeof MainAuthSsoDiscourseRouteImport
+      parentRoute: typeof MainRouteRoute
     }
     '/_main/database-services/$databaseServiceId/': {
       id: '/_main/database-services/$databaseServiceId/'
       path: '/'
       fullPath: '/database-services/$databaseServiceId/'
       preLoaderRoute: typeof MainDatabaseServicesDatabaseServiceIdIndexRouteImport
-      parentRoute: typeof MainDatabaseServicesDatabaseServiceIdRouteRoute
-    }
-    '/organization/deactivate/confirm/$confirmationId': {
-      id: '/organization/deactivate/confirm/$confirmationId'
-      path: '/organization/deactivate/confirm/$confirmationId'
-      fullPath: '/organization/deactivate/confirm/$confirmationId'
-      preLoaderRoute: typeof OrganizationDeactivateConfirmConfirmationIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/account/oauth/github/callback': {
-      id: '/account/oauth/github/callback'
-      path: '/account/oauth/github/callback'
-      fullPath: '/account/oauth/github/callback'
-      preLoaderRoute: typeof AccountOauthGithubCallbackRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/_main/user/settings/organizations': {
-      id: '/_main/user/settings/organizations'
-      path: '/organizations'
-      fullPath: '/user/settings/organizations'
-      preLoaderRoute: typeof MainUserSettingsOrganizationsRouteImport
-      parentRoute: typeof MainUserSettingsRouteRoute
-    }
-    '/_main/user/settings/api': {
-      id: '/_main/user/settings/api'
-      path: '/api'
-      fullPath: '/user/settings/api'
-      preLoaderRoute: typeof MainUserSettingsApiRouteImport
-      parentRoute: typeof MainUserSettingsRouteRoute
-    }
-    '/_main/services/$serviceId/settings': {
-      id: '/_main/services/$serviceId/settings'
-      path: '/settings'
-      fullPath: '/services/$serviceId/settings'
-      preLoaderRoute: typeof MainServicesServiceIdSettingsRouteImport
-      parentRoute: typeof MainServicesServiceIdRouteRoute
-    }
-    '/_main/services/$serviceId/metrics': {
-      id: '/_main/services/$serviceId/metrics'
-      path: '/metrics'
-      fullPath: '/services/$serviceId/metrics'
-      preLoaderRoute: typeof MainServicesServiceIdMetricsRouteImport
-      parentRoute: typeof MainServicesServiceIdRouteRoute
-    }
-    '/_main/services/$serviceId/console': {
-      id: '/_main/services/$serviceId/console'
-      path: '/console'
-      fullPath: '/services/$serviceId/console'
-      preLoaderRoute: typeof MainServicesServiceIdConsoleRouteImport
-      parentRoute: typeof MainServicesServiceIdRouteRoute
-    }
-    '/_main/sandboxes/$serviceId/metrics': {
-      id: '/_main/sandboxes/$serviceId/metrics'
-      path: '/metrics'
-      fullPath: '/sandboxes/$serviceId/metrics'
-      preLoaderRoute: typeof MainSandboxesServiceIdMetricsRouteImport
-      parentRoute: typeof MainSandboxesServiceIdRouteRoute
-    }
-    '/_main/sandboxes/$serviceId/console': {
-      id: '/_main/sandboxes/$serviceId/console'
-      path: '/console'
-      fullPath: '/sandboxes/$serviceId/console'
-      preLoaderRoute: typeof MainSandboxesServiceIdConsoleRouteImport
-      parentRoute: typeof MainSandboxesServiceIdRouteRoute
-    }
-    '/_main/one-clicks/$slug/deploy': {
-      id: '/_main/one-clicks/$slug/deploy'
-      path: '/deploy'
-      fullPath: '/one-clicks/$slug/deploy'
-      preLoaderRoute: typeof MainOneClicksSlugDeployRouteImport
-      parentRoute: typeof MainOneClicksSlugRouteRoute
-    }
-    '/_main/database-services/$databaseServiceId/settings': {
-      id: '/_main/database-services/$databaseServiceId/settings'
-      path: '/settings'
-      fullPath: '/database-services/$databaseServiceId/settings'
-      preLoaderRoute: typeof MainDatabaseServicesDatabaseServiceIdSettingsRouteImport
-      parentRoute: typeof MainDatabaseServicesDatabaseServiceIdRouteRoute
-    }
-    '/_main/database-services/$databaseServiceId/roles': {
-      id: '/_main/database-services/$databaseServiceId/roles'
-      path: '/roles'
-      fullPath: '/database-services/$databaseServiceId/roles'
-      preLoaderRoute: typeof MainDatabaseServicesDatabaseServiceIdRolesRouteImport
       parentRoute: typeof MainDatabaseServicesDatabaseServiceIdRouteRoute
     }
     '/_main/database-services/$databaseServiceId/databases': {
@@ -1087,19 +982,124 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MainDatabaseServicesDatabaseServiceIdDatabasesRouteImport
       parentRoute: typeof MainDatabaseServicesDatabaseServiceIdRouteRoute
     }
-    '/_main/auth/sso/discourse': {
-      id: '/_main/auth/sso/discourse'
-      path: '/auth/sso/discourse'
-      fullPath: '/auth/sso/discourse'
-      preLoaderRoute: typeof MainAuthSsoDiscourseRouteImport
+    '/_main/database-services/$databaseServiceId/roles': {
+      id: '/_main/database-services/$databaseServiceId/roles'
+      path: '/roles'
+      fullPath: '/database-services/$databaseServiceId/roles'
+      preLoaderRoute: typeof MainDatabaseServicesDatabaseServiceIdRolesRouteImport
+      parentRoute: typeof MainDatabaseServicesDatabaseServiceIdRouteRoute
+    }
+    '/_main/database-services/$databaseServiceId/settings': {
+      id: '/_main/database-services/$databaseServiceId/settings'
+      path: '/settings'
+      fullPath: '/database-services/$databaseServiceId/settings'
+      preLoaderRoute: typeof MainDatabaseServicesDatabaseServiceIdSettingsRouteImport
+      parentRoute: typeof MainDatabaseServicesDatabaseServiceIdRouteRoute
+    }
+    '/_main/one-clicks/$slug/': {
+      id: '/_main/one-clicks/$slug/'
+      path: '/'
+      fullPath: '/one-clicks/$slug/'
+      preLoaderRoute: typeof MainOneClicksSlugIndexRouteImport
+      parentRoute: typeof MainOneClicksSlugRouteRoute
+    }
+    '/_main/one-clicks/$slug/deploy': {
+      id: '/_main/one-clicks/$slug/deploy'
+      path: '/deploy'
+      fullPath: '/one-clicks/$slug/deploy'
+      preLoaderRoute: typeof MainOneClicksSlugDeployRouteImport
+      parentRoute: typeof MainOneClicksSlugRouteRoute
+    }
+    '/_main/project/settings/': {
+      id: '/_main/project/settings/'
+      path: '/project/settings'
+      fullPath: '/project/settings/'
+      preLoaderRoute: typeof MainProjectSettingsIndexRouteImport
       parentRoute: typeof MainRouteRoute
     }
-    '/_main/auth/sso/canny': {
-      id: '/_main/auth/sso/canny'
-      path: '/auth/sso/canny'
-      fullPath: '/auth/sso/canny'
-      preLoaderRoute: typeof MainAuthSsoCannyRouteImport
-      parentRoute: typeof MainRouteRoute
+    '/_main/sandboxes/$serviceId/': {
+      id: '/_main/sandboxes/$serviceId/'
+      path: '/'
+      fullPath: '/sandboxes/$serviceId/'
+      preLoaderRoute: typeof MainSandboxesServiceIdIndexRouteImport
+      parentRoute: typeof MainSandboxesServiceIdRouteRoute
+    }
+    '/_main/sandboxes/$serviceId/console': {
+      id: '/_main/sandboxes/$serviceId/console'
+      path: '/console'
+      fullPath: '/sandboxes/$serviceId/console'
+      preLoaderRoute: typeof MainSandboxesServiceIdConsoleRouteImport
+      parentRoute: typeof MainSandboxesServiceIdRouteRoute
+    }
+    '/_main/sandboxes/$serviceId/metrics': {
+      id: '/_main/sandboxes/$serviceId/metrics'
+      path: '/metrics'
+      fullPath: '/sandboxes/$serviceId/metrics'
+      preLoaderRoute: typeof MainSandboxesServiceIdMetricsRouteImport
+      parentRoute: typeof MainSandboxesServiceIdRouteRoute
+    }
+    '/_main/services/$serviceId/': {
+      id: '/_main/services/$serviceId/'
+      path: '/'
+      fullPath: '/services/$serviceId/'
+      preLoaderRoute: typeof MainServicesServiceIdIndexRouteImport
+      parentRoute: typeof MainServicesServiceIdRouteRoute
+    }
+    '/_main/services/$serviceId/console': {
+      id: '/_main/services/$serviceId/console'
+      path: '/console'
+      fullPath: '/services/$serviceId/console'
+      preLoaderRoute: typeof MainServicesServiceIdConsoleRouteImport
+      parentRoute: typeof MainServicesServiceIdRouteRoute
+    }
+    '/_main/services/$serviceId/metrics': {
+      id: '/_main/services/$serviceId/metrics'
+      path: '/metrics'
+      fullPath: '/services/$serviceId/metrics'
+      preLoaderRoute: typeof MainServicesServiceIdMetricsRouteImport
+      parentRoute: typeof MainServicesServiceIdRouteRoute
+    }
+    '/_main/services/$serviceId/settings': {
+      id: '/_main/services/$serviceId/settings'
+      path: '/settings'
+      fullPath: '/services/$serviceId/settings'
+      preLoaderRoute: typeof MainServicesServiceIdSettingsRouteImport
+      parentRoute: typeof MainServicesServiceIdRouteRoute
+    }
+    '/_main/user/settings/': {
+      id: '/_main/user/settings/'
+      path: '/'
+      fullPath: '/user/settings/'
+      preLoaderRoute: typeof MainUserSettingsIndexRouteImport
+      parentRoute: typeof MainUserSettingsRouteRoute
+    }
+    '/_main/user/settings/api': {
+      id: '/_main/user/settings/api'
+      path: '/api'
+      fullPath: '/user/settings/api'
+      preLoaderRoute: typeof MainUserSettingsApiRouteImport
+      parentRoute: typeof MainUserSettingsRouteRoute
+    }
+    '/_main/user/settings/organizations': {
+      id: '/_main/user/settings/organizations'
+      path: '/organizations'
+      fullPath: '/user/settings/organizations'
+      preLoaderRoute: typeof MainUserSettingsOrganizationsRouteImport
+      parentRoute: typeof MainUserSettingsRouteRoute
+    }
+    '/account/oauth/github/callback': {
+      id: '/account/oauth/github/callback'
+      path: '/account/oauth/github/callback'
+      fullPath: '/account/oauth/github/callback'
+      preLoaderRoute: typeof AccountOauthGithubCallbackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/organization/deactivate/confirm/$confirmationId': {
+      id: '/organization/deactivate/confirm/$confirmationId'
+      path: '/organization/deactivate/confirm/$confirmationId'
+      fullPath: '/organization/deactivate/confirm/$confirmationId'
+      preLoaderRoute: typeof OrganizationDeactivateConfirmConfirmationIdRouteImport
+      parentRoute: typeof rootRouteImport
     }
   }
 }
