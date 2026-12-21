@@ -305,7 +305,7 @@ class ServiceFormBuilder {
   }
 
   set volumes(entries: IterableIterator<[key: string, value: string]>) {
-    const volumes: Record<string, Partial<ServiceVolume>> = {};
+    const volumes = new Map<string, Partial<ServiceVolume>>();
 
     for (const [key, value] of entries) {
       const { field, name } = this.parseVolumeKey(key);
@@ -314,23 +314,25 @@ class ServiceFormBuilder {
         continue;
       }
 
+      const volume = volumes.get(name) ?? { name };
+
       if (field === 'size') {
         const size = Number(value);
 
         if (Number.isInteger(size) && size > 0) {
-          volumes[name] ??= { name };
-          volumes[name].size = size;
+          volume.size = size;
+          volumes.set(name, volume);
         }
       }
 
       if (field === 'path') {
-        volumes[name] ??= { name };
-        volumes[name].mountPath = value;
+        volume.mountPath = value;
+        volumes.set(name, volume);
       }
     }
 
-    if (Object.values(volumes).length > 0) {
-      this.set('volumes', Object.values(volumes));
+    if (volumes.size > 0) {
+      this.set('volumes', Array.from(volumes.values()));
     }
   }
 

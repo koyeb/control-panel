@@ -451,6 +451,16 @@ describe('parseDeployParams', () => {
 
       expect(test.getValues()).not.toHaveProperty('volumes');
     });
+
+    it('volume named after a prototype property', () => {
+      test.params.append('volume_size[__proto__]', '1');
+      test.params.append('volume_path[__proto__]', '/data');
+
+      test.getValues();
+
+      expect(({} as Record<string, unknown>).size).toBeUndefined();
+      expect(({} as Record<string, unknown>).mountPath).toBeUndefined();
+    });
   });
 
   describe('health checks', () => {
