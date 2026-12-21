@@ -3,6 +3,9 @@ name: Deploy one-click apps
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   tests:
     name: Run end-to-end tests
