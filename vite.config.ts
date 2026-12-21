@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
@@ -65,6 +66,7 @@ export default defineConfig({
       filePath: 'version.txt',
       content: () => process.env.VITE_APP_VERSION ?? 'unknown',
     }),
+    contentSecurityPolicy(),
     sentryVitePlugin({
       org: 'gokoyeb',
       project: 'kdx',
@@ -141,4 +143,73 @@ function outputFile({ filePath, content }: OutputFileOptions): Plugin {
       await fs.writeFile(path.join(dist, filePath), content());
     },
   };
+}
+
+function contentSecurityPolicy(): Plugin {
+  return {
+    name: 'contentSecurityPolicy',
+    apply: 'build',
+    // index.html is final once emitted: html transforms (such as preload's formatting) can rewrite inline scripts
+    enforce: 'post',
+    generateBundle(_options, bundle) {
+      const html = bundle['index.html'];
+
+      // storybook builds its preview (iframe.html) with this config too
+      if (html?.type !== 'asset' || typeof html.source !== 'string') {
+        return;
+      }
+
+      const posthogApiHost = process.env.VITE_POSTHOG_API_HOST;
+
+      const policy = {
+        'default-src': ["'self'"],
+        'script-src': [
+          "'self'",
+          // shiki runs its regular expression engine as a webassembly module
+          "'wasm-unsafe-eval'",
+          ...inlineScriptHashes(html.source),
+          'https://js.stripe.com',
+          'https://*.js.stripe.com',
+          'https://app.intercom.io',
+          'https://widget.intercom.io',
+          'https://js.intercomcdn.com',
+          'https://*.posthog.com',
+          ...(posthogApiHost ? [new URL(posthogApiHost).origin] : []),
+        ],
+        'style-src': ["'self'", "'unsafe-inline'"],
+        'img-src': ["'self'", 'data:', 'blob:', 'https:'],
+        'font-src': ["'self'", 'data:', 'https:'],
+        'media-src': ["'self'", 'https:'],
+        'connect-src': ["'self'", 'https:', 'wss:', 'data:'],
+        'frame-src': ['https:'],
+        'worker-src': ["'self'", 'blob:'],
+        'object-src': ["'none'"],
+        'base-uri': ["'self'"],
+      };
+
+      const content = Object.entries(policy)
+        .map(([directive, sources]) => [directive, ...sources].join(' '))
+        .join('; ');
+
+      const head = /<head(\s[^>]*)?>/;
+
+      if (!head.test(html.source)) {
+        throw new Error('Cannot add the content security policy: index.html has no <head> element');
+      }
+
+      html.source = html.source.replace(
+        head,
+        (tag) => `${tag}\n    <meta http-equiv="Content-Security-Policy" content="${content}" />`,
+      );
+    },
+  };
+}
+
+function inlineScriptHashes(html: string): string[] {
+  return Array.from(html.matchAll(/<script(?![^>]*\ssrc=)[^>]*>([\s\S]*?)<\/script>/g), ([, script = '']) => {
+    // the html parser normalizes newlines before the browser hashes the script
+    const hash = createHash('sha256').update(script.replace(/\r\n?/g, '\n')).digest('base64');
+
+    return `'sha256-${hash}'`;
+  });
 }
