@@ -25,7 +25,7 @@ export function AuthKitProvider({ queryClient, children }: AuthKitProviderProps)
   assert(clientId !== undefined);
 
   const onRedirectCallback = async ({ state }: RedirectParams) => {
-    window.location.href = state?.next ?? '/';
+    window.location.href = getSameOriginUrl(state?.next);
   };
 
   return (
@@ -39,6 +39,26 @@ export function AuthKitProvider({ queryClient, children }: AuthKitProviderProps)
       <AuthKitGuard queryClient={queryClient}>{children}</AuthKitGuard>
     </BaseAuthKitProvider>
   );
+}
+
+// the redirect target comes from the sign-in URL, so it must not leave the app
+export function getSameOriginUrl(next: string | undefined): string {
+  if (next === undefined) {
+    return '/';
+  }
+
+  try {
+    const url = new URL(next, window.location.origin);
+
+    // absolute, as a same-origin path like //evil.com would be read as protocol-relative
+    if (url.origin === window.location.origin) {
+      return url.href;
+    }
+  } catch {
+    //
+  }
+
+  return '/';
 }
 
 type AuthKitGuardProps = {
