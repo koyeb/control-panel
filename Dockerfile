@@ -1,11 +1,11 @@
-FROM node:20-slim AS build
+FROM node:26.15.1-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS build
 
 RUN apt-get update
 RUN apt-get install -y ca-certificates
 
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
-RUN npm install -g corepack@latest && corepack enable
+RUN npm install -g corepack@0.37.0 && corepack enable
 
 WORKDIR /app
 
@@ -61,9 +61,7 @@ ENV SENTRY_AUTH_TOKEN $SENTRY_AUTH_TOKEN
 COPY . .
 RUN pnpm run build
 
-FROM nginx:latest
-
-RUN apt-get update
+FROM nginx:1.30.9-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
 
 COPY --from=build /app/dist /usr/share/nginx/html
 

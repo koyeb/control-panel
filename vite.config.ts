@@ -119,6 +119,8 @@ export default defineConfig({
     reporters: 'verbose',
     dir: 'src',
     restoreMocks: true,
+    // node >= 25 defines its own localStorage global, which shadows happy-dom's
+    execArgv: ['--no-experimental-webstorage'],
   },
 });
 
