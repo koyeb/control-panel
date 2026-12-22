@@ -170,7 +170,9 @@ async function fetchOneClickApps(): Promise<ApiOneClickApp[]> {
 
 async function fetchOneClickApp(slug: string): Promise<{ metadata: ApiOneClickApp; description: string }> {
   const websiteUrl = getConfig('websiteUrl');
-  const response = await fetch(`${websiteUrl}/api/one-click-apps/${slug}`, { mode: 'cors' });
+  const response = await fetch(`${websiteUrl}/api/one-click-apps/${encodeURIComponent(slug)}`, {
+    mode: 'cors',
+  });
 
   if (!response.ok) {
     if (response.status === 404) {

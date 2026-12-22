@@ -37,6 +37,8 @@ export function initPosthog() {
     capture_pageview: false,
     capture_pageleave: true,
     autocapture: false,
+    // replays record page text, secrets included: keep them off whatever the posthog project settings say
+    disable_session_recording: true,
   });
 }
 

@@ -7,6 +7,9 @@ on:
       - production
       - staging
 
+permissions:
+  contents: read
+
 env:
   PROJECT_ID: ${{ secrets.GCP_PROJECT }}
   DOCKER_IMAGE: eu.gcr.io/${{ secrets.GCP_PROJECT }}/koyeb-console
@@ -68,7 +71,7 @@ jobs:
 
       - name: Push docker image
         run: |
-          REF_NAME=${{ github.ref_name }}
+          REF_NAME="$GITHUB_REF_NAME"
           SHORT_SHA1="${GITHUB_SHA:0:7}"
           DATE=$(date +%s)
 

@@ -1,5 +1,6 @@
 import '@fontsource-variable/inter';
 import '@fontsource-variable/jetbrains-mono';
+import './application/zod-jitless';
 import './side-effects';
 import './styles.css';
 

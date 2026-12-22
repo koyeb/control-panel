@@ -8,6 +8,7 @@ import {
 import { useAuth } from '@workos-inc/authkit-react';
 import { AnsiUp } from 'ansi_up';
 import { addMilliseconds, sub } from 'date-fns';
+import { escape as escapeHtml } from 'lodash-es';
 import { useEffect, useLayoutEffect, useMemo, useReducer } from 'react';
 
 import { API, getApiQueryKey, isApiQueryKey, useApi, useOrganizationQuotas } from 'src/api';
@@ -53,7 +54,7 @@ export function useLogs({ tail, ansiMode, ...params }: UseLogsParams): LogsApi {
 
     return [...(history.data ?? []), ...stream.lines].map((line) => ({
       ...line,
-      html: ansiMode === 'interpret' ? ansi.ansi_to_html(line.text) : stripAnsi(line.text),
+      html: ansiMode === 'interpret' ? ansi.ansi_to_html(line.text) : escapeHtml(stripAnsi(line.text)),
     }));
   }, [history.data, stream.lines, ansiMode]);
 

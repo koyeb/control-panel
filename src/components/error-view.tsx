@@ -27,9 +27,9 @@ export function ErrorComponent({ error, reset, info }: ErrorComponentProps) {
     <ErrorView
       code={code}
       httpStatus={status}
-      message={error.message}
+      message={error instanceof Error ? error.message : undefined}
       onReset={reset}
-      stack={error.stack}
+      stack={error instanceof Error ? error.stack : undefined}
       componentStack={info?.componentStack}
     />
   );

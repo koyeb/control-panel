@@ -108,7 +108,20 @@ function buildUrl(
   const url = new URL(path, baseUrl ?? window.location.origin);
 
   for (const [key, value] of Object.entries(params.path ?? {})) {
-    url.pathname = url.pathname.replaceAll(encodeURIComponent(`{${key}}`), String(value));
+    const segment = encodeURIComponent(String(value));
+
+    // rejected like an invalid parameter from the API, so it is neither retried nor reported
+    if (segment === '.' || segment === '..') {
+      const message = `Invalid path parameter ${key}: ${segment}`;
+
+      throw new ApiError(new Response(null, { status: 400 }), {
+        status: 400,
+        code: 'invalid_argument',
+        message,
+      });
+    }
+
+    url.pathname = url.pathname.replaceAll(encodeURIComponent(`{${key}}`), segment);
   }
 
   for (const [key, value] of Object.entries(params.query ?? {})) {

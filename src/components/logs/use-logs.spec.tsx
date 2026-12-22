@@ -194,6 +194,26 @@ describe('useLogs', () => {
     ]);
   });
 
+  it.each(['strip', 'interpret'] as const)(
+    'renders HTML in log lines as text (%s mode)',
+    async (ansiMode) => {
+      logEntries = [createApiLogEntry({ msg: '\u001b[31m<img src=x onerror="alert(1)">' })];
+
+      const { result } = renderHook(() => useLogs(params({ ansiMode })), { wrapper });
+
+      await waitFor(() => expect(result.current.loading).toBe(false));
+
+      const [line] = result.current.lines;
+      assert(line !== undefined);
+
+      const element = document.createElement('pre');
+      element.innerHTML = line.html;
+
+      expect(element.querySelector('img')).toBeNull();
+      expect(element.textContent).toEqual('<img src=x onerror="alert(1)">');
+    },
+  );
+
   it('keeps the logs history when not tailing anymore', async () => {
     const server = new MockWebSocketServer();
     window.WebSocket = MockWebSocket;
