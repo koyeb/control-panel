@@ -58,7 +58,7 @@ All `VITE_*` variables are statically replaced by Vite at build time. They are a
 
 The `Dockerfile` defines a two-stage build:
 
-**Stage 1 (`build`)** — Node 20-slim with corepack/pnpm. Installs dependencies, receives all `VITE_*` env vars as build args, and runs `pnpm build`.
+**Stage 1 (`build`)** — Node slim image (the version in `.nvmrc`) with corepack/pnpm. Installs dependencies, receives all `VITE_*` env vars as build args, and runs `pnpm build`.
 
 **Stage 2 (`nginx`)** — copies `dist/` into nginx's html directory and applies `nginx.conf`.
 
@@ -66,4 +66,5 @@ The `Dockerfile` defines a two-stage build:
 
 - Serves on port **3000**
 - SPA fallback: all 404s return `index.html` with status 200 (client-side routing)
-- CSP header: `frame-ancestors none` (prevents iframing)
+- Headers: `Content-Security-Policy: frame-ancestors 'none'` (prevents iframing) and `X-Content-Type-Options: nosniff`
+- The rest of the content security policy is a `<meta>` tag added to `index.html` at build time (see `vite.config.ts`)
