@@ -11,12 +11,11 @@ AuthKit does not support TanStack Router directly — it only supports it throug
 As AuthKit must be initialized while rendering the routes, it must be provided outside the router. A custom provider is declared in `src/application/authkit.tsx`, wrapping the base provider from authkit-react:
 
 ```tsx
-<AuthKitProvider queryClient={queryClient}>
+<AuthKitProvider>
   {(authKit) => <RouterProvider router={router} context={{ authKit }} />}
 </AuthKitProvider>
 ```
 
-````
 
 Configuration is read from environment variables via `src/application/config.ts`:
 
@@ -30,27 +29,7 @@ The redirect URI is set to `${window.location.origin}/account/workos/callback`.
 
 The client is injected into the [router's context](https://tanstack.com/router/latest/docs/guide/router-context#how-about-using-react-contexthooks), making it available to all routes.
 
-> **Warning**: An `async beforeLoad` is needed in the root route (`src/routes/__root.tsx`), even if it's empty. This is most likely due to the need for the `AuthKitGuard` workaround.
-
-## AuthKitGuard
-
-`AuthKitGuard` (in `src/application/authkit.tsx`) sits inside the provider and serves two purposes:
-
-1. **Blocks rendering while auth state is loading** — returns `null` until the WorkOS SDK has initialized.
-2. **Injects `getAccessToken` into React Query** — sets it as default `meta` on all queries and mutations, so every API call is automatically authenticated without manual token passing.
-
-```tsx
-useEffect(() => {
-  const meta = { getAccessToken: authKit.getAccessToken };
-  const options = queryClient.getDefaultOptions();
-
-  queryClient.setDefaultOptions({
-    ...options,
-    queries: { ...options.queries, meta },
-    mutations: { ...options.mutations, meta },
-  });
-});
-```
+The guard waits for AuthKit to finish initializing before mounting the router. React Query’s default token getter reads the current AuthKit client from the router context when each request runs. This lets even the first route loader use the restored session.
 
 The authentication pages themselves are managed by WorkOS, and they can be [customized through the dashboard](https://dashboard.workos.com/branding).
 
@@ -65,4 +44,3 @@ These components are wrapped inside a `WorkOSWidgetsProvider` component (`src/co
 Custom CSS to better integrate the WorkOS widget components is in `src/workos.css`. The WorkOS team recommends targeting elements using class names, but this is fragile and can break if they change the classes (which did happen).
 
 The `UsersManagement` widget shows a button to send invitations. As some plans do not offer multiple seats, this button is hidden with custom styles, injected conditionally.
-````

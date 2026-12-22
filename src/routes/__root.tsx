@@ -28,9 +28,6 @@ export const Route = createRootRouteWithContext<RouterContext>()({
   errorComponent: ErrorComponent,
   notFoundComponent: NotFoundComponent,
   pendingComponent: LogoLoading,
-
-  // wait for the authkit client to be provided
-  async beforeLoad() {},
 });
 
 function Component() {

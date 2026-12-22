@@ -105,15 +105,20 @@ function retry(failureCount: number, error: Error) {
   return failureCount <= 3;
 }
 
+// Route loaders can start on mount. Read the ready AuthKit client from the router when each request runs.
+const authMeta = { getAccessToken: (): Promise<string> => router.options.context.authKit.getAccessToken() };
+
 const queryClient = new QueryClient({
   queryCache,
   mutationCache,
   defaultOptions: {
     queries: {
+      meta: authMeta,
       throwOnError,
       retry,
     },
     mutations: {
+      meta: authMeta,
       throwOnError,
     },
   },
@@ -167,7 +172,7 @@ if (!rootElement.innerHTML) {
 
   root.render(
     <StrictMode>
-      <AuthKitProvider queryClient={queryClient}>
+      <AuthKitProvider>
         {(authKit) => <RouterProvider router={router} context={{ authKit }} />}
       </AuthKitProvider>
     </StrictMode>,

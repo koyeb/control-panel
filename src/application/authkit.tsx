@@ -1,6 +1,4 @@
-import { QueryClient } from '@tanstack/react-query';
 import { AuthKitProvider as BaseAuthKitProvider, useAuth } from '@workos-inc/authkit-react';
-import { useEffect } from 'react';
 
 import { assert } from 'src/utils/assert';
 
@@ -13,11 +11,10 @@ type RedirectParams = {
 };
 
 type AuthKitProviderProps = {
-  queryClient: QueryClient;
   children: (authKit: AuthKit) => React.ReactNode;
 };
 
-export function AuthKitProvider({ queryClient, children }: AuthKitProviderProps) {
+export function AuthKitProvider({ children }: AuthKitProviderProps) {
   const clientId = getConfig('workOsClientId');
   const apiHostname = getConfig('workOsApiHost');
   const environment = getConfig('environment');
@@ -36,7 +33,7 @@ export function AuthKitProvider({ queryClient, children }: AuthKitProviderProps)
       redirectUri={`${window.location.origin}/account/workos/callback`}
       onRedirectCallback={(params) => void onRedirectCallback(params)}
     >
-      <AuthKitGuard queryClient={queryClient}>{children}</AuthKitGuard>
+      <AuthKitGuard>{children}</AuthKitGuard>
     </BaseAuthKitProvider>
   );
 }
@@ -61,24 +58,8 @@ export function getSameOriginUrl(next: string | undefined): string {
   return '/';
 }
 
-type AuthKitGuardProps = {
-  queryClient: QueryClient;
-  children: (authKit: AuthKit) => React.ReactNode;
-};
-
-function AuthKitGuard({ queryClient, children }: AuthKitGuardProps) {
+function AuthKitGuard({ children }: AuthKitProviderProps) {
   const authKit = useAuth();
-
-  useEffect(() => {
-    const meta = { getAccessToken: authKit.getAccessToken };
-    const options = queryClient.getDefaultOptions();
-
-    queryClient.setDefaultOptions({
-      ...options,
-      queries: { ...options.queries, meta },
-      mutations: { ...options.mutations, meta },
-    });
-  });
 
   if (authKit.isLoading) {
     return null;

@@ -52,7 +52,7 @@ It's written with as little dependency as possible, to avoid coupling to third p
 
 ## Authentication
 
-Auth tokens are injected automatically. `AuthKitProvider` sets `getAccessToken` in React Query's default `meta`, so all queries and mutations receive a fresh token without manual wiring. The `useApi()` hook provides an authenticated `api` function for use outside of React Query.
+Auth tokens are injected automatically. React Query's default `meta.getAccessToken` reads the current AuthKit client from the router context, so queries and mutations can authenticate as soon as the router mounts. The `useApi()` hook provides an authenticated `api` function for use outside of React Query.
 
 ## Query Helpers (`src/api/query.ts`)
 
