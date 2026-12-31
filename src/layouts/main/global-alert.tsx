@@ -1,9 +1,7 @@
-import { Alert, Spinner } from '@koyeb/design-system';
+import { Alert } from '@koyeb/design-system';
 import { useMutation } from '@tanstack/react-query';
 
 import { apiMutation, useOrganization, useSubscriptionQuery } from 'src/api';
-import { useIdenfyLink } from 'src/application/idenfy';
-import { ExternalLink } from 'src/components/link';
 import { createTranslate } from 'src/intl/translate';
 
 const T = createTranslate('layouts.main');
@@ -28,32 +26,7 @@ export function GlobalAlert() {
 }
 
 function AccountUnderReviewAlert() {
-  const idenfyLink = useIdenfyLink();
-
-  return (
-    <Alert
-      className="mb-4"
-      variant="warning"
-      description={
-        <T
-          id="accountUnderReview"
-          values={{
-            link: (children) =>
-              idenfyLink ? (
-                <ExternalLink openInNewTab className="underline" href={idenfyLink}>
-                  {children}
-                </ExternalLink>
-              ) : (
-                <span className="underline">
-                  {children}
-                  <Spinner className="ml-1 size-em" />
-                </span>
-              ),
-          }}
-        />
-      }
-    />
-  );
+  return <Alert className="mb-4" variant="warning" description={<T id="accountUnderReview" />} />;
 }
 
 function PaymentFailureAlert() {
