@@ -24,7 +24,7 @@ The route error boundary handles errors based on their type:
 | Error type           | Behavior                                                 |
 | -------------------- | -------------------------------------------------------- |
 | `ApiError` 401       | Shows `<LogoLoading />` (waiting for auth redirect)      |
-| Account locked (403) | Shows `<AccountLocked />` (identity verification prompt) |
+| Account locked (403) | Shows `<AccountLocked />`                                |
 | All other errors     | Shows `<ErrorView />` (fallback page with error details) |
 
 `ErrorView` shows the HTTP status code, error message, a link to [status.koyeb.com](https://status.koyeb.com), and the API error code. Stack traces are only shown in development. A "Go to Dashboard" button resets the error boundary.

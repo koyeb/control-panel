@@ -1,6 +1,3 @@
-import { Spinner } from '@koyeb/design-system';
-
-import { useIdenfyLink } from 'src/application/idenfy';
 import { DocumentTitle } from 'src/components/document-title';
 import { ExternalLink } from 'src/components/link';
 import { createTranslate } from 'src/intl/translate';
@@ -33,29 +30,6 @@ export function AccountLocked() {
       <div className="text-dim">
         <T id="line2" />
       </div>
-
-      <div className="text-dim">
-        <T id="line3" values={{ link: (children) => <ValidateAccount>{children}</ValidateAccount> }} />
-      </div>
     </SecondaryLayout>
-  );
-}
-
-function ValidateAccount({ children }: { children: React.ReactNode }) {
-  const idenfyLink = useIdenfyLink();
-
-  if (idenfyLink) {
-    return (
-      <ExternalLink openInNewTab className="text-link" href={idenfyLink}>
-        {children}
-      </ExternalLink>
-    );
-  }
-
-  return (
-    <span className="underline">
-      {children}
-      <Spinner className="ml-1 size-em" />
-    </span>
   );
 }
